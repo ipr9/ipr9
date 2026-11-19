@@ -1,5 +1,7 @@
 
 ![](https://github.com/user-attachments/assets/e14de05c-339a-4b77-942a-b3a00f0d8fad)
+> 不理它，做好自己的事情
+
 ![](https://github.com/user-attachments/assets/3268de2d-ce3d-4927-8933-0d1a857fbffd)
 > 凡墙皆是门，把自己活成作品
 
@@ -40,6 +42,9 @@ Slogan：洞察创新，智护价值。
 
 ![](https://github.com/user-attachments/assets/005bfee5-52e2-4873-b2e6-b244553e7d53)
 > 五位一体
+
+![](https://github.com/user-attachments/assets/01ca0ff6-97a2-4523-9c23-0a7668ce7901)
+> 人是第一位的
 
 ```
 
