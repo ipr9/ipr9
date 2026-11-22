@@ -1,8 +1,11 @@
 
+![](https://github.com/user-attachments/assets/e6453a32-7dc4-407a-bebe-cb5ca03ad518)
 ![](https://github.com/user-attachments/assets/e14de05c-339a-4b77-942a-b3a00f0d8fad)
+![](https://github.com/user-attachments/assets/0db75ef7-5175-4fdd-9844-91f9520fce0f)
 > 不理它，做好自己的事情
 
 ![](https://github.com/user-attachments/assets/3268de2d-ce3d-4927-8933-0d1a857fbffd)
+![](https://github.com/user-attachments/assets/e0c7b49d-a7b8-433c-b688-29221b6d799d)
 > 凡墙皆是门，把自己活成作品
 
 ![](https://github.com/user-attachments/assets/235b7464-07c0-4339-9479-fa6fb1b20fa8)
@@ -19,6 +22,7 @@
 
 ![](https://github.com/user-attachments/assets/e52c8700-6144-425e-9099-fdda327dc5fc)
 ![](https://github.com/user-attachments/assets/ea2eb2cc-d80a-4058-94de-3910096489f6)
+![](https://github.com/user-attachments/assets/b900058e-e8ae-43c3-9631-412376398c69)
 > AHA 飞轮体系，起点、终点及破局关键都是ME
 
 ```
