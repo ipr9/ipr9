@@ -1,5 +1,10 @@
 
 ![](https://github.com/user-attachments/assets/e6453a32-7dc4-407a-bebe-cb5ca03ad518)
+![](https://github.com/user-attachments/assets/9e87593d-f892-4ff7-905c-a3a56bab6906)
+
+
+> 见天地，知渺小；见众生，懂包容；见自己，得自在，强者温柔...
+
 ![](https://github.com/user-attachments/assets/e14de05c-339a-4b77-942a-b3a00f0d8fad)
 ![](https://github.com/user-attachments/assets/0db75ef7-5175-4fdd-9844-91f9520fce0f)
 > 不理它，做好自己的事情
