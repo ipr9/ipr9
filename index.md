@@ -27,6 +27,7 @@
 ![](https://github.com/user-attachments/assets/e52c8700-6144-425e-9099-fdda327dc5fc)
 ![](https://github.com/user-attachments/assets/ea2eb2cc-d80a-4058-94de-3910096489f6)
 ![](https://github.com/user-attachments/assets/b900058e-e8ae-43c3-9631-412376398c69)
+![](https://github.com/user-attachments/assets/03ba76c0-37da-42e5-9ccf-bfc34a1c6895)
 > AHA 飞轮体系，起点、终点及破局关键都是ME
 
 ```
