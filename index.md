@@ -34,6 +34,9 @@ Slogan：洞察创新，智护价值。
 ![](https://github.com/user-attachments/assets/01ca0ff6-97a2-4523-9c23-0a7668ce7901)
 > 人是第一位的
 
+![](https://github.com/user-attachments/assets/c643c264-47a9-4580-83dd-857a5a0e4155)
+> 岁月如歌，品味人生，体验过程
+
 ```
 
 ‌1.‌付出不亚于任何人的努力‌：持续拼命工作，比谁都刻苦。
