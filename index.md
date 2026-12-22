@@ -1,18 +1,16 @@
 
 ![](https://github.com/user-attachments/assets/e9e0c2d0-1017-4147-94d7-71c7ef1f46f7)
-
-
-
-
+![](https://github.com/user-attachments/assets/b6fe3691-96a1-455d-90c0-f983dadf6e17)
 > 自己就是最好的作品，腹有诗书气自华，相由心生
 
 
 ![](https://github.com/user-attachments/assets/eaf4fa93-c434-4d91-b2a4-aed52257250a)
-> AHA 飞轮体系，起点、终点及破局关键都是ME
 
 
 
 
+
+> AHA 飞轮体系，起点、终点及破局关键点都是ME
 
 
 ```
