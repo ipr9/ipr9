@@ -5,11 +5,7 @@
 
 
 ![](https://github.com/user-attachments/assets/eaf4fa93-c434-4d91-b2a4-aed52257250a)
-
-
-
-
-
+![](https://github.com/user-attachments/assets/a47df958-4176-45f4-b0f6-53405bc61456)
 > AHA 飞轮体系，起点、终点及破局关键点都是ME
 
 
