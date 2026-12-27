@@ -1,6 +1,7 @@
 
 ![](https://github.com/user-attachments/assets/e9e0c2d0-1017-4147-94d7-71c7ef1f46f7)
 ![](https://github.com/user-attachments/assets/b6fe3691-96a1-455d-90c0-f983dadf6e17)
+![](https://github.com/user-attachments/assets/c7e9a409-aa74-4cea-936f-bec3d07b34d8)
 > 自己就是最好的作品，腹有诗书气自华，相由心生
 
 
