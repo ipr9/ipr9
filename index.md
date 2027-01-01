@@ -39,6 +39,10 @@ Slogan：洞察创新，智护价值。
 ![](https://github.com/user-attachments/assets/005bfee5-52e2-4873-b2e6-b244553e7d53)
 > 五位一体、三步六法、SSP 模型
 
+
+![](https://github.com/user-attachments/assets/8884ac27-4900-434b-9a9a-8d492eabf40d)
+
+
 ![](https://github.com/user-attachments/assets/01ca0ff6-97a2-4523-9c23-0a7668ce7901)
 > 人是第一位的
 
