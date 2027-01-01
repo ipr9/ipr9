@@ -32,17 +32,14 @@ Slogan：洞察创新，智护价值。
 ![](https://github.com/user-attachments/assets/4567f6ff-074a-46c5-83ca-809d1cdfd181)
 > IP Linker & Creator 
 
-
 ![](https://github.com/user-attachments/assets/ad8e8bd8-ef6c-4174-8146-3ef3a0e666d4)
 > 从t 到π，再到开
 
 ![](https://github.com/user-attachments/assets/005bfee5-52e2-4873-b2e6-b244553e7d53)
 > 五位一体、三步六法、SSP 模型
 
-
 ![](https://github.com/user-attachments/assets/8884ac27-4900-434b-9a9a-8d492eabf40d)
-
-
+![](https://github.com/user-attachments/assets/795b7aef-9a5b-45e4-93da-60c754921720)
 ![](https://github.com/user-attachments/assets/01ca0ff6-97a2-4523-9c23-0a7668ce7901)
 > 人是第一位的
 
